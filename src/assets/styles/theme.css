@@ -1,0 +1,105 @@
+/* src/assets/styles/theme.css
+   ─────────────────────────────────────────────────────────────
+   CHATTER BOX — Design Tokens
+   Palette: deep indigo/ink base + warm amber signal accent.
+   Typography: Space Grotesk (display/brand) + Inter (UI/body) + JetBrains Mono (timestamps/meta)
+   Signature: asymmetric message-bubble tails + left accent-bar active state in sidebar
+   ───────────────────────────────────────────────────────────── */
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  /* ── Color: Ink & Amber ───────────────────────────────────── */
+  --cb-ink-950: #0f1117;
+  --cb-ink-900: #161922;
+  --cb-ink-800: #1f2330;
+  --cb-ink-700: #2a2f40;
+  --cb-ink-600: #3a4156;
+  --cb-ink-400: #6b7488;
+  --cb-ink-200: #a8b0c0;
+  --cb-mist-100: #eef0f4;
+  --cb-mist-50: #f7f8fa;
+  --cb-white: #ffffff;
+
+  --cb-amber-600: #d97b29;
+  --cb-amber-500: #f0934a;
+  --cb-amber-400: #f7a868;
+  --cb-amber-100: #fde8d2;
+
+  --cb-success: #3fb27f;
+  --cb-danger: #e2574c;
+  --cb-danger-bg: #fdeceb;
+
+  /* ── Type Scale ───────────────────────────────────────────── */
+  --cb-font-display: 'Space Grotesk', sans-serif;
+  --cb-font-body: 'Inter', sans-serif;
+  --cb-font-mono: 'JetBrains Mono', monospace;
+
+  /* ── Elevation ────────────────────────────────────────────── */
+  --cb-shadow-sm: 0 1px 2px rgba(15, 17, 23, 0.06);
+  --cb-shadow-md: 0 4px 16px rgba(15, 17, 23, 0.08);
+  --cb-shadow-lg: 0 12px 32px rgba(15, 17, 23, 0.16);
+
+  /* ── Radius ───────────────────────────────────────────────── */
+  --cb-radius-sm: 6px;
+  --cb-radius-md: 10px;
+  --cb-radius-lg: 16px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--cb-font-body);
+  background: var(--cb-mist-50);
+  color: var(--cb-ink-900);
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--cb-ink-200);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--cb-ink-400);
+}
+
+/* Visible keyboard focus everywhere — accessibility floor */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--cb-amber-500);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+.cb-brand {
+  font-family: var(--cb-font-display);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.cb-mono {
+  font-family: var(--cb-font-mono);
+}

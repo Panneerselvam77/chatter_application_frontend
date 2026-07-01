@@ -1,0 +1,168 @@
+/* src/assets/styles/auth.css */
+
+.cb-auth-shell {
+  min-height: 100vh;
+  display: flex;
+  background: var(--cb-mist-50);
+}
+
+.cb-auth-aside {
+  display: none;
+  flex: 1.1;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(247, 168, 104, 0.18), transparent 45%),
+    linear-gradient(160deg, var(--cb-ink-950) 0%, var(--cb-ink-900) 60%, var(--cb-ink-800) 100%);
+  color: var(--cb-mist-100);
+  padding: 4rem 3.5rem;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+}
+
+@media (min-width: 992px) {
+  .cb-auth-aside {
+    display: flex;
+  }
+}
+
+.cb-auth-aside::after {
+  content: '';
+  position: absolute;
+  right: -120px;
+  bottom: -120px;
+  width: 360px;
+  height: 360px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(217, 123, 41, 0.25), transparent 70%);
+}
+
+.cb-auth-mark {
+  font-family: var(--cb-font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.cb-auth-mark__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--cb-amber-500);
+  box-shadow: 0 0 0 4px rgba(240, 147, 74, 0.2);
+}
+
+.cb-auth-headline {
+  font-family: var(--cb-font-display);
+  font-size: clamp(2rem, 3.2vw, 2.75rem);
+  line-height: 1.15;
+  font-weight: 600;
+  max-width: 22ch;
+  margin: 0;
+}
+
+.cb-auth-sub {
+  color: var(--cb-ink-200);
+  font-size: 1rem;
+  max-width: 34ch;
+  margin-top: 1rem;
+}
+
+.cb-auth-quote {
+  border-left: 2px solid var(--cb-amber-500);
+  padding-left: 1rem;
+  color: var(--cb-ink-200);
+  font-size: 0.92rem;
+  font-style: italic;
+}
+
+.cb-auth-main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2.5rem 1.5rem;
+}
+
+.cb-auth-card {
+  width: 100%;
+  max-width: 420px;
+}
+
+.cb-auth-card h1 {
+  font-family: var(--cb-font-display);
+  font-weight: 700;
+  font-size: 1.75rem;
+  margin-bottom: 0.25rem;
+}
+
+.cb-auth-card .cb-auth-lede {
+  color: var(--cb-ink-400);
+  margin-bottom: 1.75rem;
+  font-size: 0.95rem;
+}
+
+.cb-auth-card label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--cb-ink-700);
+  margin-bottom: 0.3rem;
+}
+
+.cb-auth-card .form-control {
+  border-radius: var(--cb-radius-sm);
+  border: 1.5px solid var(--cb-mist-100);
+  background: var(--cb-mist-50);
+  padding: 0.65rem 0.85rem;
+  font-size: 0.95rem;
+}
+
+.cb-auth-card .form-control:focus {
+  border-color: var(--cb-amber-500);
+  background: var(--cb-white);
+  box-shadow: 0 0 0 3px rgba(240, 147, 74, 0.15);
+}
+
+.cb-btn-primary {
+  background: var(--cb-ink-950);
+  border: none;
+  border-radius: var(--cb-radius-sm);
+  padding: 0.7rem 1rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.cb-btn-primary:hover,
+.cb-btn-primary:focus {
+  background: var(--cb-ink-800);
+}
+
+.cb-btn-primary:active {
+  transform: scale(0.98);
+}
+
+.cb-auth-foot {
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+  color: var(--cb-ink-400);
+  text-align: center;
+}
+
+.cb-auth-foot a {
+  color: var(--cb-amber-600);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.cb-auth-foot a:hover {
+  text-decoration: underline;
+}
+
+.cb-field-error {
+  color: var(--cb-danger);
+  font-size: 0.78rem;
+  margin-top: 0.3rem;
+}
